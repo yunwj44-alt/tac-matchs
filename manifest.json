@@ -1,0 +1,16 @@
+{
+  "name": "Tac Matchs — Citas verificadas",
+  "short_name": "Tac Matchs",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#16a34a",
+  "description": "Conoce gente verificada en tu zona con likes ilimitados, edades 18-67 y 7 apartados de match.",
+  "icons": [
+    {
+      "src": "./logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
